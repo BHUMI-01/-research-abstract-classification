@@ -1,0 +1,12 @@
+# The serialized scikit-learn models were created with scikit-learn 1.9.0.
+# Keep this version aligned when loading the supplied joblib/pickle artifacts.
+numpy>=2.0
+pandas>=2.2
+scikit-learn==1.9.0
+joblib>=1.4
+nltk>=3.9
+matplotlib>=3.9
+seaborn>=0.13
+wordcloud>=1.9
+jupyter>=1.1
+ipywidgets>=8.1

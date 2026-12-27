@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Generated prediction files
+predictions.csv
+
+# OS files
+.DS_Store
+Thumbs.db
